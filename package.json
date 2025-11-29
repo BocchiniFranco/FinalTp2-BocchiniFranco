@@ -1,0 +1,26 @@
+{
+  "name": "finaltp2-bocchinifranco",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node.",
+    "dev": "node --watch .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BocchiniFranco/FinalTp2-BocchiniFranco.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BocchiniFranco/FinalTp2-BocchiniFranco/issues"
+  },
+  "homepage": "https://github.com/BocchiniFranco/FinalTp2-BocchiniFranco#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
